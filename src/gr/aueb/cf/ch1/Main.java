@@ -7,4 +7,8 @@ public class Main {
         System.out.println("Welcome to Java programing.");
         System.out.println("Join us and learn Java programing.");
     }
+
+    public static int add(int a, int b) {
+        return a + b
+    }
 }
